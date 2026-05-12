@@ -1,16 +1,44 @@
-## Hi there 👋
+# Liam Harvey
 
-<!--
-**ecgo3/ecgo3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational physics, numerical simulation, and scientific software development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who are you?
+
+I am a high school student focused on computational physics, classical mechanics, and scientific computing. My interests include numerical methods, simulation systems, electromagnetism, and physics visualization.
+
+Currently studying:
+- F=ma National Exam
+- AP Physics C: Mechanics
+- Computational mechanics
+- Numerical simulation methods
+
+## What are you currently working on?
+
+### Itera
+A C++ classical mechanics simulation engine built with SDL2.
+
+Features include:
+- Newtonian dynamics
+- rotational mechanics
+- springs and oscillatory systems
+- momentum and energy analysis
+- command-driven simulation
+- scientific visualization
+
+## What tools do you use?
+
+### Languages
+- C++
+- C
+- Python
+
+### Tools / Libraries
+- SDL2
+- CMake
+- Git
+- Neovim
+
+## How can I reach you?
+- Email: liamharvey433@gmail.com
