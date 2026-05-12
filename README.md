@@ -1,9 +1,4 @@
 # Liam Harvey
-
-Computational physics, numerical simulation, and scientific software development.
-
----
-
 ## Who are you?
 
 I am a high school student focused on computational physics, classical mechanics, and scientific computing. My interests include numerical methods, simulation systems, electromagnetism, and physics visualization.
